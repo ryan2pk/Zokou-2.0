@@ -72,7 +72,7 @@
         }
     }
     authentification();
-    const store = (0, baileys_1.makeInMemoryStore)({
+    const store = require("./framework/store")({
         logger: pino().child({ level: "silent", stream: "store" }),
     });
     setTimeout(() => {
